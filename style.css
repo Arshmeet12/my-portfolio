@@ -444,3 +444,55 @@
     }
 }
 
+/* SELECTED WORK — Editorial Typography */
+
+#work .section-title {
+    margin-bottom: 55px;
+}
+
+/* SELECTED WORK TYPOGRAPHY */
+#work .section-title h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.8rem, 4.5vw, 4rem);
+  font-weight: 500;
+  letter-spacing: -1.5px;
+}
+
+#work .grid h3 {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: -0.4px;
+  margin: 18px 0 6px;
+  color: #333044;
+}
+
+#work .grid article > p {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.82rem;
+  line-height: 1.7;
+  color: #9290a2;
+}
+#work .grid article:hover h3 {
+    color: #927bc9;
+}
+
+#work .grid .visual {
+    border-radius: 3px;
+}
+
+#work .grid article:hover .visual {
+    border-radius: 12px;
+}
+
+#work .card-link {
+    text-decoration: none;
+    color: inherit;
+}
+
+@media(max-width: 520px) {
+    #work .grid h3 {
+        font-size: 1.8rem;
+    }
+}
+
